@@ -1,1 +1,3 @@
 == Willkommen im XGpgSig-Wiki! ==
+
+• [https://remo-web.de/doku.php?id=entwicklung:xgpgsig Weitere Informationen]
