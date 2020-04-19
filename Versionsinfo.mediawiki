@@ -1,0 +1,73 @@
+'''0.1.0.0'''  [28.07.2015] Erstellt durch: [https://github.com/HackIT0 HackIT0]<br />
+- Programmumstellung auf GNUPG Version 2 daher inkompatibel zur Version 1<br />
+- INI-Eintrag "RunGPG" mit den Wert "--batch --no-comments" darf nicht verändert,<br />
+&nbsp;&nbsp;&nbsp;sondern nur ergänzt werden<br />
+- Programm läuft mit der Version "Gpg4win-Vanilla" - Siehe: http://www.gpg4win.de<br />
+
+'''0.0.2.9'''  [17.06.2008] Erstellt durch: Hermann Hippen<br />
+- Probleme mit Leerzeichen in Verzeichnisnamen behoben<br />
+- Probleme mit Leer/Sonderzeichen im Password behoben.<br />
+- Voreinstellungen in XGpgSig.ini werden von Script, falls gesetzt, überschrieben.<br />
+- Danke an <u>Thomas Barghahn</u> für Idee & Mitwirkung.<br />
+
+'''0.0.2.8'''  [14.06.2008] Erstellt durch: Hermann Hippen<br />
+- Es gab Probleme mit der Passwortübergabe aus Scripten<br />
+- nach Leerzeichen im String wurde Rest abgeschitten<br />
+- wird dort keins gesetzt geht Abfragefenster auf.<br />
+- gesonderte Behandlung einiger Zeichen wurde entfernt<br />
+
+'''0.0.2.7'''  [14.06.2008] Erstellt durch: Hermann Hippen<br />
+- Logdatei wird erstellt - In der Ini steuerbar<br />
+- Wahlweise werden Bad Sigs oder Good Sig, keins von beiden oder beides geloggt<br />
+- Bad Sig's werden mit MID geloggt.<br />
+- Im Header erscheint 'Good Sig :-)' oder 'Bad Sig :-('<br />
+- detailierte & übersichtliche Info's in der LOG Datei.<br />
+- Danke an <u>Wolfgang Bauer</u> für Idee & Mitwirkung<br />
+
+'''0.0.2.6'''  [13.06.2008] Erstellt durch: [https://github.com/HackIT0 HackIT0]<br />
+- Pufferwert für Aufruf der GPG.EXE erhöht auf 32768<br />
+- Soundausgabe durch "#7" beim Prüfen entfernt<br />
+- XGpgSig läßt sich nur eine Instanz zu<br />
+- Besten Dank an <u>Hermann Hippen</u>!<br />
+
+'''0.0.2.5''' [24.04.2008] Erstellt durch: [https://github.com/HackIT0 HackIT0]<br />
+MD5: 744F2A5C066A54F40FF1A55E2942528C<br />
+- Pawortübergabe an DOS-Fenster (GPG.EXE) war fehlerhaft, es konnten nur<br />
+&nbsp;&nbsp;&nbsp;Kleinbuchstaben richtig übergegen werden<br />
+- neuer Header "X-PGP-Hash" mit Hash Algorithmus<br />
+- neuer Parameter "-h" zur Übergabe des Hash Algorithmus<br />
+- Header "X-PGP-CHECK" nur einmal vorhanden - mit allen Informationen<br />
+
+'''0.0.2.4''' [14.04.2008] Erstellt durch: [https://github.com/HackIT0 HackIT0]<br />
+MD5: 6F2CC2B5ED188D9C858C488EC8892059<br />
+- Kommandozeilenparameter <code>-k</code> zur Übergabe des Kennwortes beim Signieren<br />
+- INI-Datei Sektion: "XGpgSig", Eintrag "PWait" - Integerwert als Wartezeit<br />
+&nbsp;&nbsp;&nbsp;zwischen Erscheinen des GPG-Fensters (Signieren) und Senden des Kennwortes<br />
+- INI-Datei Sektion: "XGpgSig", Eintrag "ShowGPG" - Boolean<br />
+&nbsp;&nbsp;&nbsp;Anzeige des GPG-Fensters (Signieren) - Ausschalten nur mit -k Sinnvoll.<br />  
+
+'''0.0.2.3''' [12.04.2008] Erstellt durch: [https://github.com/HackIT0 HackIT0]<br />
+MD5: F475DF06B930AC40FD0EA4A929D4ECF4<br />
+- Fehlendes Leerzeile am Ende bei Extraktion aus Nachrichtentext<br />
+
+'''0.0.2.2''' [11.04.2008] Erstellt durch: [https://github.com/HackIT0 HackIT0]<br />
+MD5: 082DF38830033C5850C7C3E4C8AB7357<br />
+- Zur Analyse ist in INI-Datei Sektion: "XGpgSig" der neue Eintrag "KillTmp"<br />
+&nbsp;&nbsp;&nbsp;temporäre Dateien können somit erhalten bleiben.<br />
+
+'''0.0.2.1''' [06.04.2008] Erstellt durch: [https://github.com/HackIT0 HackIT0]<br />
+MD5: EECAD2D44BF532D0A1ED4536E95A6E61<br />
+- Exitcode wird nur bei Fehlern mit einen Wert größer 0 zurückgegeben<br />
+
+'''0.0.2.0''' [04.04.2008] Erstellt durch: [https://github.com/HackIT0 HackIT0]<br />
+- Nachrichten können nun auch geprüft werden<br />
+&nbsp;&nbsp;&nbsp;Befehl: <code>verify</code><br />
+- Nach Fehlerereignis wird nicht mehr auf Tastatureingabe gewartet<br />  
+
+'''0.0.1.1''' [03.04.2008] Erstellt durch: [https://github.com/HackIT0 HackIT0]<br />
+- Einstellungen werden jetzt aus INI-Datei gelesen<br />
+&nbsp;&nbsp;&nbsp;RunGPG    - Optionen zur Signierung<br />
+&nbsp;&nbsp;&nbsp;SigHeader - Header die zur Signierung gewählt werden<br />  
+
+'''0.0.1.0''' [02.04.2008] Erstellt durch: [https://github.com/HackIT0 HackIT0]<br />
+- Erste Version. Nachrichten können signiert werden
